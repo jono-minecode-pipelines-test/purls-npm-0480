@@ -1,0 +1,60 @@
+{
+    "name": "00_atm",
+    "version": "1.2.0",
+    "description": "",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "00_atm": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.1.2",
+        "chalk-animation": "^2.0.3",
+        "inquirer": "^9.1.4"
+    },
+    "devDependencies": {
+        "@types/chalk": "^2.2.0",
+        "@types/chalk-animation": "^1.6.1",
+        "@types/inquirer": "^9.0.3"
+    },
+    "gitHead": "baa2c2d60e98ed528eb089a78e5b683f7a0810e5",
+    "_id": "00_atm@1.2.0",
+    "_nodeVersion": "16.18.0",
+    "_npmVersion": "9.1.2",
+    "dist": {
+        "integrity": "sha512-n7z7Mbrz3O5PYe88PNpdTyWk3cIqhNHKw0DWGVXAfGeseLQ/VIOnILCmfT7keqKhkQomfwa4Ti2sYaTFjntoPw==",
+        "shasum": "9ad425499fddd3ac7a52c22446ed3895773853b7",
+        "tarball": "https://registry.npmjs.org/00_atm/-/00_atm-1.2.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14991,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICcjKNQtdnPLB7v8UHN+5pSV0UtrPiDMHMEsEmdiTCgJAiBWsvWdXef/cqffl74dIxya/fdkUsh4oZB9e6wq5WdM3w=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjjxhVACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrgBhAAnbtug5gXWUItamtkSNc9G0NT/dptHv8jqhlPjGtaKV5q77Hi\r\n7dcmBx0U0/giyJNgNesxqIXmlBvPKMqOt1v4Rab8hitDPPNfLr4Y0TswPCaw\r\nxlqJ5L+Ko6BjDXjOtbESS8l7iozgCTI/tR7/lW21jTM6VUJv0GqGli/G8q8F\r\nC6qA/QC+npgtQoKQXDd2YaWnNVaH8p4Fy+JuWSeg3DWXkH4MhZM0RvHsug18\r\nUG1d2qauUKY81bouLsl3D3GhBQv9yIcYJHGSfYZpbnVsntD1smbu7D/XWzBN\r\n8gXX15m+K3AVoYhu2TKLcJdTmwdGFy/NygEYUFfsQCXkPLBBdBojUWjShaBl\r\n2vsDUZ/9l1Ro8T6Sd24mDZz57rmsvLyaV4ECtgAFCyKiimuxXkJYWZ+tcLMz\r\noWsQ/zRfPyKPZTC8XiaMNGJRZeMEoTuCOmPeu0JDQswR6f4GvjQQXjzhtxLw\r\ntcs+K8ZK20fYNgv8NIWC9fiBSkT8f+u24lJf+fKlBEhiGCQY7tg2mGXr/veg\r\n4jpdT6JhHWBUFE/wM9yeSXJnJO52nNWPYE8tzi8IUAm8m5ehE9L22ZTXe0eZ\r\nVWyCkP2wOM+krh4dH0aeCNXNTHG3hN8+TFxGq13SgjzTbXmn0Ny9UEz7G8Mt\r\neM195G1JK81/j2X7T1zBcFNl7pltHHh47Xk=\r\n=nZq9\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "sajidmunawar",
+        "email": "sajidmunawar666@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sajidmunawar",
+            "email": "sajidmunawar666@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/00_atm_1.2.0_1670322261098_0.51448107892759"
+    },
+    "_hasShrinkwrap": false
+}

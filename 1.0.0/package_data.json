@@ -1,0 +1,53 @@
+{
+    "name": "007-atm-machine",
+    "version": "1.0.0",
+    "description": "This is cli based atm machine",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "007-atm-machine": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Danish Noor"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "@types/inquirer": "^9.0.7",
+        "inquirer": "^9.2.23"
+    },
+    "_id": "007-atm-machine@1.0.0",
+    "_nodeVersion": "20.14.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-XBgm75eBT2fG9keWst/GYkOPH6dNaYVTorcxu1vM2StlcMkhwRCRjs5/CBT9ydoPiLmvfPEG53+IE+g4GP92gA==",
+        "shasum": "57ebcf23cc2e1c0f2e7c5a182e327dadcf19e82e",
+        "tarball": "https://registry.npmjs.org/007-atm-machine/-/007-atm-machine-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 17845,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDaiLgQ8ZE9AbsskDSqNeBpiIoxwaKWHQUmfvpVn449ZQIhALfZjTE6Vkbo7XUGOHlumCEaag+EtUcI3P14D2+fELIE"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "danishnoor007",
+        "email": "kinzadani00@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "danishnoor007",
+            "email": "kinzadani00@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/007-atm-machine_1.0.0_1717929002106_0.9843533803421507"
+    },
+    "_hasShrinkwrap": false
+}
